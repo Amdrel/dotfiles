@@ -88,6 +88,7 @@ alias ll="ls -alh"
 alias vi="vim"
 alias nn=pnpm
 alias tmux="tmux -u"
+unalias tl
 
 # Custom keybinds.
 
@@ -192,11 +193,11 @@ jqfmt() {
 }
 
 # Add pyenv to the path so multiple python versions can be accessed.
-export PATH="$HOME/.pyenv/shims:$PATH"
-
-if which pyenv >/dev/null 2>&1; then
-  eval "$(pyenv init -)"
-fi
+# export PATH="$HOME/.pyenv/shims:$PATH"
+#
+# if which pyenv >/dev/null 2>&1; then
+#   eval "$(pyenv init -)"
+# fi
 
 # Reset cursor to steady underline before each prompt. Neovim 0.12+ no longer
 # allows overriding the cursor shape on exit via VimLeave autocmds, so I have
