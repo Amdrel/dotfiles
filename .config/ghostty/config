@@ -35,10 +35,10 @@ macos-icon = custom
 #macos-icon-ghost-color = 080808
 #macos-icon-screen-color = 000000
 
-#background-image = ~/.wallpaper
-#background-image-opacity = 0.05
-#background-image-fit = cover
-#background-blur = 100
+background-image = ~/.wallpaper
+background-image-opacity = 0.08
+background-image-fit = cover
+background-blur = 100
 
 # Makes CTRL-backspace delete words.
 keybind = ctrl+backspace=text:\x17
